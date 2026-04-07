@@ -1,4 +1,4 @@
-const API = "http://localhost:5000/notes";
+const API = "https://smart-notes-backend-85h4.onrender.com/notes";
 
 async function getNotes() {
     const res = await fetch(API);
