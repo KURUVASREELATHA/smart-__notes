@@ -1,0 +1,112 @@
+/* 🌈 Animated Gradient Background */
+body {
+    margin: 0;
+    height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(-45deg, #667eea, #764ba2, #6dd5ed, #2193b0);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 🌊 Animation */
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* 📦 Main Container */
+.container {
+    width: 400px;
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    background: rgba(180, 14, 14, 0.1);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    text-align: center;
+    color: rgb(7, 105, 167);
+}
+
+/* 📝 Title */
+h1 {
+    margin-bottom: 20px;
+}
+
+/* ✍️ Input Section */
+.input-box {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+/* 🔤 Input */
+input {
+    width: 70%;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+
+/* ➕ Button */
+button {
+    padding: 10px;
+    margin-left: 10px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background: linear-gradient(45deg, #ff6a00, #ee0979);
+    color: rgb(226, 44, 12);
+    transition: 0.3s;
+}
+
+/* ✨ Hover */
+button:hover {
+    transform: scale(1.1);
+}
+
+/* 📋 Notes List */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* 🧾 Note Item */
+li {
+    background: rgba(17, 17, 16, 0.2);
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    animation: fadeIn 0.5s ease;
+}
+
+/* 🎬 Fade animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 🗑️ Delete button */
+li button {
+    background: #ff4b5c;
+}
+
+/* ✏️ Edit button */
+li button:nth-child(3) {
+    background: #00c9a7;
+}
